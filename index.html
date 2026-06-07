@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home-Epic Travels</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="topbar">
+            <a class="brand" href="index.html">
+                <img src="IMG/EPIC GREEN PNG.png" alt="Epic Travels logo">
+                <span>EPIC TRAVELS</span>
+            </a>
+            <button class="nav-toggle" aria-expanded="false" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact1.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">Feel the Adventure</p>
+                <h1>Experience Uganda’s most iconic journeys.</h1>
+                <p>Plan unforgettable travel with curated safari packages, gorilla treks, waterfall escapes, and premium local adventures.</p>
+                <a href="#destinations" class="button button-primary">Explore Packages</a>
+            </div>
+        </section>
+
+        <section class="section-header" id="destinations">
+            <p class="eyebrow">Featured Destinations</p>
+            <h2>Travel packages crafted for unforgettable memories.</h2>
+            <p style="max-width: 720px; color: #617b64; margin-top: 1rem;">Choose from premium Uganda trips designed for wildlife, culture, and adventure in one stunning destination.</p>
+        </section>
+
+        <section class="destination-grid">
+            <article class="destination-card">
+                <figure>
+                    <img src="IMG/IMG-20260526-WA0034.jpg" alt="All-Inclusive Resort">
+                </figure>
+                <div class="card-content">
+                    <h3>All-Inclusive Resort</h3>
+                    <p>
+                        This package includes hotel, meals, drinks, activities, airport transfer. <br>
+                        And its best for Beach holidays, stress-free trips. 
+
+                    </p>
+                    <button class="button button-primary book-button" data-package="All-Inclusive Resort">Book Now</button>
+                </div>
+            </article>
+            <article class="destination-card">
+                <figure>
+                    <img src="IMG/IMG-20260526-WA0035.jpg" alt="Wildlife Safari">
+                </figure>
+                <div class="card-content">
+                    <h3>Wildlife Safari</h3>
+                    <p>Explore Uganda's Queen Elizabeth and Murchison National Parks and other wildlife sights with expert guides and premium safari lodges.</p>
+                    <button class="button button-primary book-button" data-package="Wildlife Safari">Book Now</button>
+                </div>
+            </article>
+            <article class="destination-card">
+                <figure>
+                    <img src="IMG/car-rentals.jpg" alt="Car Rental">
+                </figure>
+                <div class="card-content">
+                    <h3>Car Rental</h3>
+                    <p>Get on the road with our car rental packages - built to give you flexibility, convenience and transparent pricing without the hasles of piecing everything together yourself..</p>
+                    <button class="button button-primary book-button" data-package="Car Rental">Book Now</button>
+                </div>
+            </article>
+        </section>
+
+        <section class="value-proposition">
+            <div class="section-header">
+                <p class="eyebrow">Why travel with us</p>
+                <h2>Modern travel design with local expertise.</h2>
+            </div>
+            <div class="value-grid">
+                <article class="feature-card">
+                    <h3>Local guides</h3>
+                    <p>Expert guides who know Uganda’s landscapes, wildlife, and hidden travel experiences intimately.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Flexible itineraries</h3>
+                    <p>Choose from adventure packages, relaxed escapes, and bespoke journeys that fit your schedule.</p>
+                </article>
+                <article class="feature-card">
+                    <h3>Trusted comfort</h3>
+                    <p>Stay in premium eco-lodges, boutique camps, and carefully selected guesthouses for a safe trip.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <div class="footer-content">
+            <section class="footer-section">
+                <h4>Epic Travels</h4>
+                <p>Experience Uganda with curated journeys, modern design, and responsible travel support.</p>
+            </section>
+            <section class="footer-section">
+                <h4>Contact</h4>
+                <p>📍 Kampala, Uganda</p>
+                <p>📞 +256706990997</p>
+                <p>📧 info@epictravels.com</p>
+                <p>💬 <a href="https://wa.me/256706990997" target="_blank" style="color: inherit; text-decoration: none;">WhatsApp +256706990997</a></p>
+            </section>
+            <section class="footer-section">
+                <h4>Follow</h4>
+                <p><a href="https://facebook.com/epictravels" target="_blank">Facebook</a></p>
+                <p><a href="https://instagram.com/epictravels" target="_blank">Instagram</a></p>
+                <p><a href="https://twitter.com/epictravels" target="_blank">Twitter</a></p>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Epic Travels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="modal-backdrop hidden" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal">
+            <div class="modal-body">
+                <div class="modal-header">
+                    <div>
+                        <p class="eyebrow">Book your adventure</p>
+                        <h2 id="modalTitle">Reserve Your Package</h2>
+                    </div>
+                    <button class="modal-close" id="modalClose" aria-label="Close window">×</button>
+                </div>
+                <p class="modal-subtitle">Complete this booking form and receive a confirmation right away.</p>
+                <p style="margin:0 0 1.2rem; color:#617b64;">Prefer to book by chat? Message us directly on WhatsApp at <a href="https://wa.me/256706990997" target="_blank" style="color: var(--accent);">+256706990997</a>.</p>
+                <form id="bookingForm">
+                    <input type="hidden" id="bookingPackage" name="package" value="">
+                    <label>
+                        Full name
+                        <input type="text" name="name" required placeholder="Your name">
+                    </label>
+                    <label>
+                        Email address
+                        <input type="email" name="email" required placeholder="you@example.com">
+                    </label>
+                    <label>
+                        Notes
+                        <textarea name="notes" placeholder="Let us know any preferences"></textarea>
+                    </label>
+                    <button type="submit" class="button button-primary">Confirm booking</button>
+                </form>
+                <div class="booking-success" id="bookingSuccess">
+                    <p>Thanks for booking with Epic Travels! We have saved your request and will contact you soon.</p>
+                    <p style="margin-top: 0.75rem;">For urgent confirmation, send a WhatsApp message to <a href="https://wa.me/256706990997" target="_blank" style="color: var(--primary);">+256706990997</a>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
